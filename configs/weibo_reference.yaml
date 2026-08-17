@@ -1,0 +1,74 @@
+# Reference configuration aligned with the revised manuscript.
+# Fill all PATH_REQUIRED values before a paper-faithful rerun.
+seed: 42
+
+data:
+  dataset: weibo
+  users_csv: "PATH_REQUIRED/users.csv"
+  posts_csv: "PATH_REQUIRED/posts.csv"
+  follows_csv: "PATH_REQUIRED/follows.csv"
+  labels_csv: "PATH_REQUIRED/labels.csv"
+  split_seed: 42  # implementation choice: the manuscript does not state the split RNG seed
+  train_fraction: 0.70
+  val_fraction: 0.10
+  test_fraction: 0.20
+  min_posts: 5
+  language: zh
+  langid_confidence: 0.90
+  recent_k: 30
+  max_seq_length: 128
+
+model:
+  macbert_name_or_path: "PATH_REQUIRED/MacBERT-base"
+  text_dim: 768
+  hgat_hidden_dim: 256
+  hgat_layers: 2
+  hgat_heads: 4
+  fusion_dim: 256
+  classifier_hidden_dim: 128
+  dropout: 0.30
+
+training:
+  batch_size: 32
+  epochs: 30
+  transformer_lr: 2.0e-5
+  other_lr: 1.0e-3
+  weight_decay: 0.01
+  warmup_fraction: 0.10
+  gradient_clip_norm: 1.0
+  patience: 5
+  fgm_epsilon: 1.0
+  adversarial_loss_weight: 1.0
+
+semantic:
+  sentence_encoder_name_or_path: "PATH_REQUIRED/sentence-BERT-Chinese"
+
+attacks:
+  tier1:
+    enabled: true
+    budgets: [0.00, 0.05, 0.10, 0.15]
+    semantic_threshold: 0.85
+    hownet_top_k: 5
+    mlm_top_k: 5
+    max_resampling_attempts: 3
+    reduced_budget_factor: 0.5
+  tier2:
+    enabled: true
+    generator_name_or_path: "PATH_REQUIRED/mT5-CP"
+    candidate_count: 5
+    top_p: 0.90
+    temperature: 0.80
+    default_similarity_threshold: 0.80
+    similarity_thresholds: [0.70, 0.80, 0.90]
+    jaccard_ceiling: 0.50
+    fallback_tier1_budget: 0.10
+    max_new_tokens: 128  # implementation detail not fixed by the manuscript
+  tier3:
+    enabled: true
+    insertion_budgets: [0, 1, 2, 3]
+    fillers_path: "PATH_REQUIRED/tier3_fillers_30.txt"
+    semantic_threshold: 0.90
+    max_fraction: 0.10
+    ltp_model: "LTP/small"  # implementation detail; parser family is specified, exact checkpoint is not
+    blocked_dependency_labels: ["DE", "POB", "CMP"]
+    max_resampling_attempts: 10  # manuscript says resample on failure but gives no maximum

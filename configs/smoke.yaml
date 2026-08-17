@@ -1,0 +1,20 @@
+seed: 42
+semantic:
+  sentence_encoder_name_or_path: null
+attacks:
+  tier1:
+    semantic_threshold: 0.85
+    max_resampling_attempts: 3
+    reduced_budget_factor: 0.5
+  tier2:
+    candidate_count: 5
+    top_p: 0.90
+    temperature: 0.80
+    default_similarity_threshold: 0.80
+    jaccard_ceiling: 0.50
+    fallback_tier1_budget: 0.10
+  tier3:
+    fillers_path: resources/tier3_fillers.demo.txt
+    semantic_threshold: 0.90
+    max_fraction: 0.10
+    max_resampling_attempts: 3

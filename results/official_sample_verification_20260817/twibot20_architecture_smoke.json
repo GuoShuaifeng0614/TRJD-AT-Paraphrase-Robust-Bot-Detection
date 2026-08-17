@@ -1,0 +1,31 @@
+{
+  "embedding_for_smoke_only": "deterministic SHA-256-derived 768-D vectors; not semantic embeddings",
+  "finite_gate": true,
+  "finite_logits": true,
+  "follow_edges": 1139,
+  "gate_max": 0.5886496901512146,
+  "gate_mean": 0.49907156825065613,
+  "gate_min": 0.37295717000961304,
+  "gate_shape": [
+    100,
+    256
+  ],
+  "graph_post_nodes": 2770,
+  "graph_user_nodes_including_neighbor_only": 1168,
+  "hgat_backend": "pure-PyTorch reference backend",
+  "input": "official TwiBot-20 public sample",
+  "interpretation": "Validates official-sample ingestion, K-window assembly, graph construction, two HGAT layers, gated fusion, and classifier tensor flow. It does not reproduce manuscript performance.",
+  "labels_used": false,
+  "logit_shape": [
+    100
+  ],
+  "macbert_used": false,
+  "output_fingerprint_sha256": "220627f5bc5222674ebf9bb14cb212993f40a7d64f7c6d7b10c71d7cf3add137",
+  "publish_edges": 2770,
+  "recent_k": 30,
+  "sample_accounts_scored": 100,
+  "scientific_result": false,
+  "seed": 42,
+  "test_type": "non-scientific architecture/data-pipeline smoke test",
+  "timeline_nonpadding_posts": 2770
+}

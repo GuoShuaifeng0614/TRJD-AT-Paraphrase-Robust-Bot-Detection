@@ -1,0 +1,30 @@
+{
+  "deduplicated_directed_neighbor_edges": 1139,
+  "directed_edges_between_sample_users": 32,
+  "domains_as_spelled_in_sample": [
+    "Bussiness",
+    "Entertainment",
+    "Politics",
+    "Sports"
+  ],
+  "input_filename": "TwiBot-20_sample.json",
+  "input_sha256": "28eaef799079c79257c8747a444434ddd539e04cf17dd556297a318fada11f8e",
+  "labels_present": false,
+  "neighbor_only_external_user_ids": 1068,
+  "raw_follower_entries": 534,
+  "raw_following_entries": 605,
+  "reason_metrics_unavailable": "The official public sample omits labels.",
+  "recent_k": 30,
+  "sample_users": 100,
+  "scientific_metrics_available": false,
+  "source": "official TwiBot-20 public sample",
+  "total_tweets": 17372,
+  "tweet_count_max": 200,
+  "tweet_count_mean": 173.72,
+  "tweet_count_median": 200.0,
+  "tweet_count_min": 0,
+  "tweets_retained_at_recent_k": 2770,
+  "users_with_at_least_recent_k": 89,
+  "users_with_neighbor_object": 62,
+  "users_with_tweets": 99
+}

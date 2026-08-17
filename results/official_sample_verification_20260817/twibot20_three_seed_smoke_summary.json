@@ -1,0 +1,44 @@
+{
+  "all_runs_finite": true,
+  "common_counts": {
+    "follow_edges": 1139,
+    "graph_post_nodes": 2770,
+    "graph_user_nodes_including_neighbor_only": 1168,
+    "publish_edges": 2770,
+    "recent_k": 30,
+    "sample_accounts_scored": 100
+  },
+  "input": "official TwiBot-20 public sample (labels absent)",
+  "note": "Seed-specific differences are expected because model weights are randomly initialized. No performance metric is computed.",
+  "runs": [
+    {
+      "finite_gate": true,
+      "finite_logits": true,
+      "gate_max": 0.5886496901512146,
+      "gate_mean": 0.49907156825065613,
+      "gate_min": 0.37295717000961304,
+      "output_fingerprint_sha256": "220627f5bc5222674ebf9bb14cb212993f40a7d64f7c6d7b10c71d7cf3add137",
+      "seed": 42
+    },
+    {
+      "finite_gate": true,
+      "finite_logits": true,
+      "gate_max": 0.6049361824989319,
+      "gate_mean": 0.4998694360256195,
+      "gate_min": 0.3917955756187439,
+      "output_fingerprint_sha256": "78c6cec2554b637c340a5b0aa9cc12efc761626eccbcca8d07457545666c07f0",
+      "seed": 123
+    },
+    {
+      "finite_gate": true,
+      "finite_logits": true,
+      "gate_max": 0.6157858371734619,
+      "gate_mean": 0.500687837600708,
+      "gate_min": 0.3844667971134186,
+      "output_fingerprint_sha256": "aeb751494bd888cdf61e205e490d0026efc1b729a81e57bf33089b6b2fdd8ab4",
+      "seed": 2024
+    }
+  ],
+  "scientific_result": false,
+  "test_type": "three-seed architecture/data-pipeline smoke verification"
+}

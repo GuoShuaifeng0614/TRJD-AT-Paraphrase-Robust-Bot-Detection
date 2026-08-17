@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying manuscript."
+title: "TRJD-AT: Text–Relation Joint Modeling for Paraphrase-Robust Chinese Social Bot Detection"
+type: software
+authors:
+  - family-names: Guo
+    given-names: Shuaifeng
+  - family-names: Zhou
+    given-names: Yunqian
+repository-code: "https://github.com/GuoShuaifeng0614/TRJD-AT-Paraphrase-Robust-Bot-Detection"
+license: MIT
+version: 2.1.0
+date-released: 2026-08-17
+preferred-citation:
+  type: article
+  title: "Text–relation joint modeling improves the robustness of Chinese social bot detection against paraphrasing attacks"
+  authors:
+    - family-names: Guo
+      given-names: Shuaifeng
+    - family-names: Zhou
+      given-names: Yunqian
+  year: 2026
+  notes: "Manuscript under peer review/revision; journal publication metadata should be added only after acceptance."

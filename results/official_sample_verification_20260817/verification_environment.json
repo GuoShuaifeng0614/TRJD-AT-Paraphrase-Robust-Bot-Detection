@@ -1,0 +1,15 @@
+{
+  "important": "This is the environment used for public-material verification, not the historical manuscript training environment.",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "paper_contract_audit": "16 critical values checked; OK",
+  "platform": "Linux-6.18.35-x86_64-with-glibc2.41",
+  "python": "3.13.5",
+  "pyyaml": "6.0.3",
+  "scikit_learn": "1.8.0",
+  "torch": "2.10.0+cpu",
+  "torch_geometric_installed": false,
+  "unit_tests": "9 passed",
+  "verification_backend": "pure-PyTorch reference HGAT",
+  "verification_date": "2026-08-17"
+}
